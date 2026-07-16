@@ -6,7 +6,16 @@ public class SalarySystem {
         Scanner input = new Scanner(System.in);
         boolean exit = false;
 
-      
+        while (!exit) {
+            System.out.println("\n--------------------------------------------------------------");
+            System.out.println("|                  SALARY INFORMATION SYSTEM                 |");
+            System.out.println("--------------------------------------------------------------\n");
+            System.out.println("    [1] Calculate Income Tax");
+            System.out.println("    [2] Calculate Annual Bonus");
+            System.out.println("    [3] Calculate Loan amount");
+            System.out.println("    [4] Exit\n");
+            
+            System.out.print("Enter an option to continue > ");
             
             
             if (input.hasNextInt()) {
